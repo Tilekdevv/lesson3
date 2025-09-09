@@ -1,0 +1,44 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "titles": ["Iphone 13", "Iphone 14", "Iphone 15", "Iphone 16"],
+      "images": [
+        "https://mdriveasia.com/cdn/shop/products/13_5465f3ea-6ce2-4701-bacf-58801917fbe6_600x.png?v=1659007185",
+        "https://asiastore.kg/image/cache/catalog/iphone/iphone14/iphone14/blue/wwen_iphone14_q422_blue_pdp_image_position-1a-450x450.jpg",
+        "https://asiastore.kg/image/cache/catalog/iphone/iphone15/1515%2B/blue/iphone_15_plus_blue_pdp_image_position-1__ww-en-1200x1200.jpg",
+        "https://iplus.com.ge/images/detailed/11/iPhone_16_Plus_White_PDP_Image_Position_1__ce-WW_iia4-2z.jpg"
+      ]
+    },
+    {
+      "id": 2,
+      "titles": ["Iphone 13", "Iphone 14", "Iphone 15", "Iphone 16"],
+      "images": [
+        "https://mdriveasia.com/cdn/shop/products/13_5465f3ea-6ce2-4701-bacf-58801917fbe6_600x.png?v=1659007185",
+        "https://asiastore.kg/image/cache/catalog/iphone/iphone14/iphone14/blue/wwen_iphone14_q422_blue_pdp_image_position-1a-450x450.jpg",
+        "https://asiastore.kg/image/cache/catalog/iphone/iphone15/1515%2B/blue/iphone_15_plus_blue_pdp_image_position-1__ww-en-1200x1200.jpg",
+        "https://iplus.com.ge/images/detailed/11/iPhone_16_Plus_White_PDP_Image_Position_1__ce-WW_iia4-2z.jpg"
+      ]
+    },
+    {
+      "id": 3,
+      "titles": ["Iphone 13", "Iphone 14", "Iphone 15", "Iphone 16"],
+      "images": [
+        "https://mdriveasia.com/cdn/shop/products/13_5465f3ea-6ce2-4701-bacf-58801917fbe6_600x.png?v=1659007185",
+        "https://asiastore.kg/image/cache/catalog/iphone/iphone14/iphone14/blue/wwen_iphone14_q422_blue_pdp_image_position-1a-450x450.jpg",
+        "https://asiastore.kg/image/cache/catalog/iphone/iphone15/1515%2B/blue/iphone_15_plus_blue_pdp_image_position-1__ww-en-1200x1200.jpg",
+        "https://iplus.com.ge/images/detailed/11/iPhone_16_Plus_White_PDP_Image_Position_1__ce-WW_iia4-2z.jpg"
+      ]
+    },
+    {
+      "id": 4,
+      "titles": ["Iphone 13", "Iphone 14", "Iphone 15", "Iphone 16"],
+      "images": [
+        "https://mdriveasia.com/cdn/shop/products/13_5465f3ea-6ce2-4701-bacf-58801917fbe6_600x.png?v=1659007185",
+        "https://asiastore.kg/image/cache/catalog/iphone/iphone14/iphone14/blue/wwen_iphone14_q422_blue_pdp_image_position-1a-450x450.jpg",
+        "https://asiastore.kg/image/cache/catalog/iphone/iphone15/1515%2B/blue/iphone_15_plus_blue_pdp_image_position-1__ww-en-1200x1200.jpg",
+        "https://iplus.com.ge/images/detailed/11/iPhone_16_Plus_White_PDP_Image_Position_1__ce-WW_iia4-2z.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+/* width: 500px;
+  height: 500px;
+  background: green;
+  color: black; */
+/* display: flex; */
+/* .tasks { */
+/* display: flex; карточкаларды катарлаш коюу */
+/* flex-wrap: wrap; эгер орун жетпесе, кийинки сапка түшөт */
+/* gap: 20px; карточкалардын ортосундагы аралык
+}
+/* .task img {
+  width: 200px;
+  height: 200px;
+} */

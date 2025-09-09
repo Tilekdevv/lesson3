@@ -1,0 +1,46 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  /* background: rgba(139, 108, 108, 0.694); */
+  color: white;
+  height: 60px;
+}
+
+.header img {
+  width: 100px;
+}
+
+.task h1 {
+  margin: 30px 0;
+  color: black;
+  font-size: 40px;
+  font-weight: 400;
+  display: flex;
+  justify-content: center;
+}
+
+.block {
+  margin: 50px 0;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  gap: 30px;
+  width: 960px;
+  height: 300px;
+}
+
+nav {
+  display: flex;
+  gap: 40px;
+}
+
+nav a:hover {
+  transform: scale(1.1);
+  transition: 1s;
+  background: rgb(247, 22, 10);
+  padding: 3px;
+  border-radius: 10px;
+  color: white;
+}
